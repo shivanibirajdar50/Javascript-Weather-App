@@ -1,0 +1,101 @@
+*{
+    padding: 0%;
+    margin: 0%;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    box-sizing: border-box;
+}
+body{
+    width: 100%;
+    height: 100vh;
+    background: linear-gradient(110deg, rgb(197, 55, 79), rgb(238, 97, 118), rgb(218, 133, 133));
+    display: grid;
+    place-content: center;
+}
+.box{
+    width: 450px;
+    background: white;
+    border-radius: 8px;
+    padding: 20px;
+    border: 2px solid silver;
+}
+.box .title{
+    width: 100%;
+    height: 70;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(110deg, rgb(197, 7, 39), rgb(218, 55, 80), rgb(232, 122, 122));
+    color: transparent;
+    background-clip: text;
+    font-weight: 580;
+}
+.box .search{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    overflow: hidden;
+    gap: 0.2em;
+    border: 2px solid silver;
+    border-radius: 5px;
+    margin: 20px 0;
+}
+.box .search input{
+    width: 75%;
+    padding: 10px;
+    border: none;
+    outline: none;
+    transition: all ease-in 0.2s;
+}
+.box .search button{
+    width: 25%;
+    padding: 10px;
+    background: #ddd;
+    border: none;
+    outline: none;
+    transition: all ease-in 0.1s;
+    font-weight: 550;
+    cursor: pointer;
+}
+.box .search button:active{
+    background: rgb(231, 39, 71);
+    color: white;
+}
+.box .even{
+    width: 100%;
+    display: flex;
+    align-items: start;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+.box .even p{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.box .input-field label{
+    font-size: 17px;
+    font-weight: 550;
+    background: linear-gradient(110deg, rgb(232, 50, 81), rgb(244, 56, 84), rgb(215, 85, 85));
+    color: transparent;
+    background-clip: text;
+}
+.box .center{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+.box .odd{
+    width: 100%;
+    display: flex;
+    align-items: start;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+.box .odd p{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+    <script defer src="script.js"></script>
+</head>
+<body>
+    
+    <div class="box">
+        <div class="title">
+            <h2> 🌥 Weather App</h2>
+        </div>
+        <div class="search">
+            <input id="cityname" type="text"/>
+            <button id="btn-action"> ⌕ Search</button>
+        </div>
+        <div class="even">
+            <div class="input-field">
+             <label>🌦️ Description</label>
+             <p id="desc">Empty</p>
+            </div>
+            <div class="input-field">
+             <label>🌡Temperature</label>
+             <p id="temp">0 °C</p>
+            </div>
+        </div>
+        <div class="input-field">
+            <div class="center">
+             <label>Pressure</label>
+             <p id="pressure">0</p>
+            </div>
+        </div>
+        <div class="odd">
+            <div class="input-field">
+             <label>💧Humidity</label>
+             <p id="humid">0</p>
+            </div>
+            <div class="input-field">
+             <label>🌫Wind Speed</label>
+             <p id="wind">0</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
